@@ -28,6 +28,16 @@ I wanted to create a simple and welcoming online store where users can browse pr
 - Figma
 - GitHub and GitHub Pages
 
+## Getting started
+
+1. Clone or download the repository.
+2. Open the project folder in VS Code.
+3. Run index.html using Live Server.
+
+## AI Usage
+
+AI assistance used during this project is documented in [AI_LOG.md](AI_LOG.md).
+
 ## Project links
 
 - [Live website](https://imvalkyrie.github.io/Everly/)
